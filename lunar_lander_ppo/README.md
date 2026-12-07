@@ -22,6 +22,8 @@ Use VS Code's Python/Jupyter extensions or your existing Jupyter installation. A
 
 ## Project contents
 
+Share the clean `dist/lunar_lander_ppo.zip` from the repository root. The generated `dist/` folder is not committed. It excludes the local `.venv` installation and temporary worker files; dependencies can be recreated from `requirements.txt`. Keep the installed environment locally for running the notebook.
+
 ```text
 lunar_lander_ppo.ipynb     complete implementation, experiments, report text, and demo
 requirements.txt          pinned dependencies

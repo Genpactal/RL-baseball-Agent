@@ -1,0 +1,12 @@
+{
+  "python": "3.14.7 (main, Sep  1 2026, 14:17:30) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "runtime_seconds": 26.959766099986155,
+  "config_sha256": "77be9d9b5f9daca792c0a484ca108b7dac5af008eb431c23e96344daa0e04e31",
+  "tie_breaking": "training random ties; evaluation first maximum in up/down/left/right order",
+  "checks": "Environment, planner, Q-update, and short seeded-repeat assertions passed"
+}

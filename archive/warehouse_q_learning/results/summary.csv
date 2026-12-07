@@ -1,0 +1,5 @@
+policy,n,return_value_mean,return_value_sample_sd,steps_mean,steps_sample_sd,success_mean,success_sample_sd,collisions_mean,collisions_sample_sd,floor_entries_mean,floor_entries_sample_sd
+Q-learning,5,36.0,0.0,14.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+Shortest distance (BFS),1,20.0,,10.0,,1.0,,0.0,,4.0,
+Cost-aware (Dijkstra),1,36.0,,14.0,,1.0,,0.0,,0.0,
+Uniform random (batch mean),5,-405.63,8.622748981618335,181.46300000000002,2.9041082968787486,0.263,0.03251922508301819,51.423,0.9664147660295754,6.325,0.3234192325759247

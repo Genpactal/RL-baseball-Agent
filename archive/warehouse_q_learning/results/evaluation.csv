@@ -1,0 +1,13 @@
+policy,seed,return_value,steps,success,collisions,floor_entries
+Q-learning,42,36.0,14,1,0,0
+Q-learning,123,36.0,14,1,0,0
+Q-learning,456,36.0,14,1,0,0
+Q-learning,789,36.0,14,1,0,0
+Q-learning,2026,36.0,14,1,0,0
+Shortest distance (BFS),,20.0,10,1,0,4
+Cost-aware (Dijkstra),,36.0,14,1,0,0
+Uniform random (batch mean),42,-417.825,185.64,0.23,52.89,6.425
+Uniform random (batch mean),123,-396.965,179.07,0.295,50.255,6.325
+Uniform random (batch mean),456,-410.74,182.655,0.23,51.465,6.745
+Uniform random (batch mean),789,-399.055,178.44,0.295,51.535,5.845
+Uniform random (batch mean),2026,-403.565,181.51,0.265,50.97,6.285

@@ -1,0 +1,35 @@
+{
+  "map": [
+    "........",
+    "..####..",
+    "..####..",
+    ".D.HH.P.",
+    "........",
+    "..####..",
+    "..####..",
+    "........"
+  ],
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "episodes": 10000,
+  "alpha": 0.1,
+  "gamma": 0.99,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "decay_fraction": 0.8,
+  "floor_cost": 5,
+  "max_steps": 200,
+  "random_evaluation_episodes_per_seed": 200,
+  "evaluation_seed_offset": 100000,
+  "action_order": [
+    "up",
+    "down",
+    "left",
+    "right"
+  ]
+}

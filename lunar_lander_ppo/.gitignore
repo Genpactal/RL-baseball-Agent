@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+results/worker_seed_*.log
+results/config_seed_*.json
+results/training_run_*.json

@@ -7,3 +7,9 @@ __pycache__/
 !.env.example
 .DS_Store
 Thumbs.db
+
+# Local tooling, caches, and generated submission archives.
+/tmp/
+/dist/
+/output/
+/*.zip
