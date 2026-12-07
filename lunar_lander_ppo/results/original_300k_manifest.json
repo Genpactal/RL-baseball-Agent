@@ -1,0 +1,32 @@
+{
+  "python": "3.13.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "Box2D": "2.3.10",
+    "pygame-ce": "2.5.8",
+    "pillow": "13.0.0"
+  },
+  "training_runs": [
+    {
+      "seed": 42,
+      "actual_timesteps": 303104,
+      "seconds": 470.8595358999992
+    },
+    {
+      "seed": 123,
+      "actual_timesteps": 303104,
+      "seconds": 195.95501479999803
+    },
+    {
+      "seed": 456,
+      "actual_timesteps": 303104,
+      "seconds": 452.04579379999996
+    }
+  ],
+  "evaluation_episodes_per_policy": 20
+}

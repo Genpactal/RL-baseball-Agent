@@ -1,0 +1,1 @@
+PPO held-out return: 8.5 ± 99.3 (sample SD across three training-seed means). This is lower or equal than the heuristic's 267.0. PPO rest rate: 31.7%; return-at-least-200 rate: 6.7%; timeout rate: 53.3%. Training used 18.6 minutes on this machine.

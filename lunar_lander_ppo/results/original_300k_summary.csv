@@ -1,0 +1,4 @@
+policy,mean_return,sample_sd,variability,rest_rate,threshold_rate,timeout_rate
+PPO,8.457443870337315,99.32343682375969,across 3 training-seed means,0.31666666666666665,0.06666666666666667,0.5333333333333333
+Heuristic,266.9923085670459,20.983346490027287,across 20 test episodes,1.0,1.0,0.0
+Random,-222.99157932685608,126.16841517243417,across 20 test episodes,0.0,0.0,0.0

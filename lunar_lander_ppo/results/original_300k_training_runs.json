@@ -1,0 +1,17 @@
+[
+  {
+    "seed": 42,
+    "actual_timesteps": 303104,
+    "seconds": 470.8595358999992
+  },
+  {
+    "seed": 123,
+    "actual_timesteps": 303104,
+    "seconds": 195.95501479999803
+  },
+  {
+    "seed": 456,
+    "actual_timesteps": 303104,
+    "seconds": 452.04579379999996
+  }
+]

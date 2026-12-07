@@ -1,0 +1,44 @@
+{
+  "python": "3.13.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "Box2D": "2.3.10",
+    "pygame-ce": "2.5.8",
+    "pillow": "13.0.0"
+  },
+  "training_runs": [
+    {
+      "seed": 42,
+      "actual_timesteps": 1015808,
+      "seconds": 506.8301725999918
+    },
+    {
+      "seed": 123,
+      "actual_timesteps": 1015808,
+      "seconds": 469.97135989996605
+    },
+    {
+      "seed": 456,
+      "actual_timesteps": 1015808,
+      "seconds": 426.57679680001456
+    },
+    {
+      "seed": 789,
+      "actual_timesteps": 1015808,
+      "seconds": 488.79934779996984
+    },
+    {
+      "seed": 2026,
+      "actual_timesteps": 1015808,
+      "seconds": 469.61652319994755
+    }
+  ],
+  "training_seed_count": 5,
+  "comparison_episodes_per_agent": 20,
+  "additional_episodes_per_agent": 20
+}

@@ -1,0 +1,1 @@
+PPO comparison return: 254.5 ± 7.8 (sample SD across 5 training-seed means). This is lower or equal than the heuristic's 267.0. PPO rest rate: 100.0%; return-at-least-200 rate: 99.0%; timeout rate: 0.0%. Summed per-seed training runtime: 39.4 minutes on this machine.
